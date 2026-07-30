@@ -1,0 +1,74 @@
+.first-section {
+    background-color: rgb(129, 68, 233);
+    border: 1.5px;
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+.second-section {
+    background-color: rgb(237, 226, 248);
+    border: 1.5px;
+    border-radius: 10px;
+    padding: 1px;
+    text-align: center;
+    color: rgb(131, 63, 241);
+    font-style: italic;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+.third-section {
+    background-color: rgb(229, 210, 247);
+    border-radius: 10px;
+    padding: 16px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgb(116, 39, 238);
+}
+#color-name {
+    color: rgb(116, 39, 238);
+}
+#color-about {
+    color: rgb(116, 39, 238);
+}
+.fourth-section {
+    background-color: rgb(229, 210, 247);
+    border-radius: 10px;
+    padding: 16px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgb(116, 39, 238);
+}
+#color-skills {
+    color: rgb(116, 39, 238);
+}
+.font {
+    font-weight: bold;
+}
+#li1 {
+    color: rgb(116, 39, 238);
+}
+#li2 {
+    color: rgb(47, 47, 235);
+}
+#li3 {
+    color: rgb(16, 130, 16);
+}
+.fifth-section {
+    background-color: rgb(229, 210, 247);
+    border-radius: 10px;
+    padding: 16px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgb(116, 39, 238);
+}
+#color-articles {
+    color: rgb(116, 39, 238);
+}
+#color-lire {
+    color: rgb(116, 39, 238);
+}
